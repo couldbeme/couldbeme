@@ -26,6 +26,10 @@ Both build against Lean 4.35.0 and Mathlib v4.35.0. The proofs carry no `sorry` 
 [sashazhu.com](https://sashazhu.com) — research explainers, built to be played with
 rather than only read.
 
+### Contact
+
+[alexa.zhuravl@gmail.com](mailto:alexa.zhuravl@gmail.com)
+
 ### Interests
 
 One-dimensional dynamics and the arithmetic of its growth rates · formal verification
